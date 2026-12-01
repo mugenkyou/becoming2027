@@ -1,25 +1,40 @@
 # Becoming 2027
 
-> Becoming 2027 (also written "Becoming2027") is a free personal year planner. Tagline: "Become who you said you would." It is a personal system for turning your ambitions into a realistic yearly plan and making meaningful progress every day.
+> Becoming 2027 (also written "Becoming2027") is a free guided personal year-planning system. Tagline: "Become who you said you would." It helps people turn ambitions, habits and real-life constraints into a practical 2027 plan and daily five-minute actions.
+
+## What Becoming 2027 is (and is not)
+
+- Becoming 2027 is a free guided 13-chapter interview and prompt generator running in your browser.
+- The website itself does NOT run an AI model, require an account, charge money, or ask for an API key.
+- It converts your answers (stored only in browser `localStorage`) into a structured master prompt.
+- You paste that prompt into Claude (or another capable AI model), which performs the planning and generates your personalised 2027 Year Engine dashboard.
+- It is not a PDF download, Notion template, subscription SaaS, or autonomous AI agent.
 
 ## How it works
 
-1. Explore the live demo: a fully populated dashboard for a fictional person halfway through 2027.
-2. Answer a guided interview of 13 chapters, one question at a time: The Big Picture, Career & Education, Money, Health & Fitness, Relationships & Family, Personal Development, Skills & Learning, Travel & Experiences, Lifestyle & Home, Habits & Routine, Obstacles & Reality Check, Life Areas, and a Future Self Letter. Follow-up questions appear only when an answer needs clarifying.
-3. Get a personalised master prompt. Paste it into Claude to build your own "Year Engine": yearly goals, 12-week milestones, monthly and weekly actions, and a daily five-minute task.
+1. Explore the live demo: an interactive 2027 Year Engine populated for a fictional person (Aanya) halfway through 2027.
+2. Answer the guided 13-chapter interview (`create.html`): The Big Picture, Career & Education, Money, Health & Fitness, Relationships & Family, Personal Development, Skills & Learning, Travel & Experiences, Lifestyle & Home, Habits & Routine, Obstacles & Reality Check, Life Areas, and Future Self Letter. Conditional follow-ups appear only when relevant.
+3. Copy or download your personalised master prompt and paste it into Claude (Pro/Max or Claude Code recommended for full dashboard output; free plan and other capable models also work).
 
-## Key facts
+## Year Engine dashboard features
 
-- Free. No account, no payment, no API key.
-- The website runs no AI itself; it generates a prompt. The planning happens in Claude or another capable AI model.
-- Best results come from a paid Claude plan (Pro or Max) or Claude Code with the most capable model. The free plan works decently but may hit usage limits on the long prompt. Result quality depends on the model.
-- Answers are stored only in the visitor's browser (localStorage). Nothing is sent to a server.
-- The interview takes about 20 to 30 minutes and can be resumed later.
-- Dashboard features: Wheel of Life, 5-Minute Mode with timer, 365-day streak, Goal Bingo, identity statements and anti-vision, future-self letter, Fresh Start, quarterly roadmap (Plant, Grow, Harvest, Reflect).
+- Yearly goals with measurable success criteria and 12-week milestones
+- Weekly actions and 5-Minute Mode with a countdown timer
+- Wheel of Life radar chart and Life Areas progress tracking
+- 365-day consistency dot tracker and Goal Bingo (25 squares)
+- Identity statements, anti-vision, Future Self Letter, and Fresh Start recovery log
+- Plant, Grow, Harvest and Reflect quarterly roadmap
 
-## Links
+## Key pages & guides
 
 - [Home](https://becoming2027.vercel.app/)
-- [Live demo](https://becoming2027.vercel.app/demo.html)
-- [Create your year](https://becoming2027.vercel.app/create.html)
-- [Source code](https://github.com/mugenkyou/becoming2027)
+- [Create Your Year (13-Chapter Interview)](https://becoming2027.vercel.app/create.html)
+- [Live Demo Dashboard](https://becoming2027.vercel.app/demo.html)
+- [How to Plan Your Year](https://becoming2027.vercel.app/how-to-plan-your-year)
+- [12-Week Goal Planning](https://becoming2027.vercel.app/12-week-goal-planning)
+- [2027 Goal Setting Guide](https://becoming2027.vercel.app/2027-goal-setting-guide)
+
+## Creator & source
+
+- Created by: [sachinskyte on X](https://x.com/sachinskyte)
+- Source code: [GitHub repository](https://github.com/mugenkyou/becoming2027)

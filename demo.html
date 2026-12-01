@@ -3,16 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Demo · Becoming 2027</title>
-<meta name="description" content="Explore the Becoming 2027 demo: a live year-planning dashboard with Wheel of Life, 5-Minute Mode, a 365-day streak, Goal Bingo, a future-self letter and a quarterly roadmap.">
+<title>Live Demo · 2027 Year Engine Dashboard | Becoming 2027</title>
+<meta name="description" content="Explore the Becoming 2027 interactive demo: a 2027 Year Engine with Wheel of Life, 5-Minute Mode, 365-day streak, Goal Bingo and roadmap.">
 <link rel="canonical" href="https://becoming2027.vercel.app/demo.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#2445DF">
-<meta property="og:title" content="Becoming 2027 · Live demo">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Becoming 2027">
+<meta property="og:url" content="https://becoming2027.vercel.app/demo.html">
+<meta property="og:title" content="Live Demo · 2027 Year Engine Dashboard | Becoming 2027">
+<meta property="og:description" content="Explore an interactive 2027 Year Engine dashboard with Wheel of Life, 5-Minute Mode, 365-day streak, Goal Bingo and quarterly roadmap.">
 <meta property="og:image" content="https://becoming2027.vercel.app/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1440">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Becoming 2027 interactive demo dashboard">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@sachinskyte">
+<meta name="twitter:title" content="Live Demo · 2027 Year Engine Dashboard | Becoming 2027">
+<meta name="twitter:description" content="Explore an interactive 2027 Year Engine dashboard with Wheel of Life, 5-Minute Mode, 365-day streak, Goal Bingo and quarterly roadmap.">
+<meta name="twitter:image" content="https://becoming2027.vercel.app/og.png">
+<meta name="twitter:image:alt" content="Becoming 2027 interactive demo dashboard">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://becoming2027.vercel.app/demo.html#webpage",
+      "url": "https://becoming2027.vercel.app/demo.html",
+      "name": "Live Demo · 2027 Year Engine Dashboard | Becoming 2027",
+      "description": "Explore the Becoming 2027 interactive demo: a 2027 Year Engine with Wheel of Life, 5-Minute Mode, 365-day streak, Goal Bingo and roadmap.",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://becoming2027.vercel.app/#website" },
+      "breadcrumb": { "@id": "https://becoming2027.vercel.app/demo.html#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://becoming2027.vercel.app/demo.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://becoming2027.vercel.app/" },
+        { "@type": "ListItem", "position": 2, "name": "Live Demo", "item": "https://becoming2027.vercel.app/demo.html" }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600;1,9..144,800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,800&family=Inter:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--blue:#2445DF;--cream:#F5F2E8;--ink:#171513;--white:#fff;--yellow:#FFD84D;--lav:#B9A5E8;--mute:#6b665d;--grid:rgba(23,21,19,.06)}
 *{box-sizing:border-box}
@@ -26,7 +67,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .hand{font-family:Caveat,'Comic Sans MS',cursive}
 .mono{font-family:'Space Mono',ui-monospace,monospace}
 .lbl{font-family:'Space Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
-.lw{color:rgba(255,255,255,.75)}
+.lw{color:rgba(255,255,255,.85)}
 .muted{color:var(--mute)}
 .small{font-size:12px}
 .page{max-width:1220px;margin:0 auto;padding:22px 22px 80px}
@@ -199,20 +240,55 @@ table.t tr.now td{background:var(--yellow);font-weight:700}
 @media (max-width:900px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g2{grid-template-columns:1fr}.sechead{flex-direction:column;align-items:flex-start}}
 @media (max-width:600px){.g3,.g4{grid-template-columns:1fr}.page{padding:16px 14px 70px}.hero{padding:20px}.bingo{gap:5px}.bcell{font-size:10px;padding:4px}.trk{grid-template-columns:1fr 1fr}.hero-side{align-items:flex-start}}
 .democta{position:fixed;right:18px;bottom:18px;z-index:40;font-size:13px;padding:10px 16px;box-shadow:4px 4px 0 var(--ink)}
+.skip-link{position:absolute;left:-999px}.skip-link:focus{left:12px;top:12px;z-index:99;background:#fff;padding:6px 10px;border:2px solid var(--ink)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+footer.foot{max-width:1220px;margin:20px auto 0;padding:22px 22px 76px;border-top:2.5px solid var(--ink);display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.foot-links{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.foot-credit{font-size:12.5px;color:var(--mute);display:inline-flex;align-items:center;gap:6px}
+.foot-credit a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.foot-credit a:hover{color:var(--blue)}
+.navlink{white-space:nowrap;font-weight:600;font-size:13px;color:var(--ink);text-decoration:none;padding:5px 10px;border-radius:999px;border:2px solid transparent}
+.navlink:hover{border-color:var(--ink)}
 @media (max-width:600px){.democta{left:14px;right:14px;justify-content:center}}
-@media print{.top,.democta{display:none}}
+@media print{.top,.democta,.foot{display:none}}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#app">Skip to dashboard</a>
 <header class="top"><div class="top-in">
   <a class="logo" href="./" style="color:inherit;text-decoration:none" title="Back to Becoming 2027"><b>Becoming</b>2027</a><span class="pill y" title="Sample data for a fictional person. Your own answers are stored separately.">Demo</span>
-  <nav class="tabs" id="tabs"></nav>
+  <nav class="tabs" id="tabs" aria-label="Dashboard sections"></nav>
   <button class="btn sm" data-act="openSettings" title="Name, backup and restore">⚙ Backup</button>
 </div></header>
-<main class="page" id="app"></main>
+<main class="page" id="app">
+  <section class="hero">
+    <div style="flex:1;min-width:260px">
+      <div class="lbl lw">Becoming 2027 · Live interactive demo</div>
+      <div class="big">2027</div>
+      <h1 class="hand idline" style="font-weight:400">→ Explore Aanya's 2027 Year Engine dashboard</h1>
+      <p style="max-width:560px;margin-top:12px">This sample Year Engine shows how Becoming 2027 turns a 13-chapter interview into a complete personal dashboard: Wheel of Life, 5-Minute Mode timer, 365-day consistency dots, Goal Bingo, Identity, Future Self Letter, Fresh Start and a 4-quarter Roadmap.</p>
+      <div class="row wrap mt-s">
+        <a class="btn yel" href="create.html">Create Your Own Year →</a>
+        <a class="btn" href="./">Back to Home</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <span class="logo"><b>Becoming</b>2027</span>
+  <span class="muted small">Demo data stays separate in this browser.</span>
+  <span class="foot-credit">Built by <a href="https://x.com/sachinskyte" target="_blank" rel="noopener noreferrer">@sachinskyte</a> on X</span>
+  <span class="sp"></span>
+  <nav class="foot-links" aria-label="Footer navigation">
+    <a class="navlink" href="./">Home</a>
+    <a class="navlink" href="create.html">Create Your Year</a>
+    <a class="navlink" href="/how-to-plan-your-year">Planning Guide</a>
+    <a class="btn sm" href="https://github.com/mugenkyou/becoming2027" target="_blank" rel="noopener noreferrer">★ Star on GitHub</a>
+  </nav>
+</footer>
 
 <div class="ov" id="settings"><div class="card">
-  <div class="row"><div><div class="lbl">Settings</div><h3 class="serif h3">You & your data</h3></div><span class="sp"></span><button class="x" data-act="closeSettings">×</button></div>
+  <div class="row"><div><div class="lbl">Settings</div><h2 class="serif h3">You & your data</h2></div><span class="sp"></span><button class="x" data-act="closeSettings">×</button></div>
   <hr class="d">
   <label class="lbl">Your name (shown on the dashboard)</label>
   <input class="in mt-s" id="setName" data-path="name" data-rerender="1" placeholder="Type your name">
@@ -226,7 +302,7 @@ table.t tr.now td{background:var(--yellow);font-weight:700}
 </div></div>
 
 <div class="ov" id="ask"><div class="card">
-  <h3 class="serif h3" id="askMsg">Are you sure?</h3>
+  <h2 class="serif h3" id="askMsg">Are you sure?</h2>
   <div class="row mt"><span class="sp"></span><button class="btn" data-act="askNo">Cancel</button><button class="btn pri" data-act="askYes">Yes</button></div>
 </div></div>
 <input type="file" id="importFile" accept="application/json,.json" hidden>
@@ -397,7 +473,7 @@ function spark(vals,w=90,h=26){
   const pts=vals.map((v,i)=>`${(i/(vals.length-1)*(w-4)+2).toFixed(1)},${(h-3-(v-mn)/sp*(h-6)).toFixed(1)}`).join(' ');
   return `<svg width="${w}" height="${h}" class="spark"><polyline points="${pts}" fill="none" stroke="#2445DF" stroke-width="2" stroke-linejoin="round"/></svg>`;
 }
-const head=(lbl,title,note='')=>`<div class="sechead"><div><div class="lbl">${lbl}</div><h2 class="serif h2">${title}</h2></div>${note?`<p class="note">${note}</p>`:''}</div>`;
+const head=(lbl,title,note='')=>`<div class="sechead"><div><div class="lbl">${lbl}</div><h1 class="serif h2">${title}</h1></div>${note?`<p class="note">${note}</p>`:''}</div>`;
 function list(path,ph='Add…'){
   const arr=getPath(path)||[];
   return `${arr.map((x,i)=>`<div class="ck"><span class="muted mono small">${pad(i+1)}</span><textarea class="bare auto" rows="1" data-path="${path}.${i}">${esc(x)}</textarea><button class="x" title="Remove" data-act="listDel" data-path="${path}" data-i="${i}">×</button></div>`).join('')||'<p class="empty">Nothing here yet.</p>'}
@@ -453,7 +529,7 @@ function vDashboard(){
       <div class="lbl lw">The year I do what I say${S.name?' · '+esc(S.name):''}</div>
       <div class="big">2027</div>
       <div class="word"><span class="lbl lw">Word of the year</span><span class="serif it">${esc(S.word)}</span></div>
-      <div class="hand idline">→ ${esc(S.identity)}</div>
+      <h1 class="hand idline" style="font-weight:400">→ ${esc(S.identity)}</h1>
     </div>
     <div class="hero-side">
       <div style="position:relative">${ring(pct,140,13,'#FFD84D','rgba(255,255,255,.22)',false)}<div style="position:absolute;inset:0;display:grid;place-items:center;text-align:center"><div><div class="blk" style="font-size:34px;color:#FFD84D;-webkit-text-stroke:1px #171513">${pct}%</div><div class="lbl lw" style="font-size:8.5px">of 2027 lived</div></div></div></div>
