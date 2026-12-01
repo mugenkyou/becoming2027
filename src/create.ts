@@ -164,6 +164,7 @@ function vDone(): string {
       <div class="row wrap mt-s" style="gap:6px">${CATEGORIES.map((c) => `<span class="pill ${done.includes(c.id) ? 'b' : ''}">${done.includes(c.id) ? '✓ ' : ''}${esc(c.title)}</span>`).join('')}</div></div>
     <div class="card l"><div class="lbl">What happens next</div>
       <p class="mt-s" style="font-size:15px"><b>Copy your prompt, open Claude, attach your original dashboard reference if needed, and paste the prompt to generate your personalised Year Engine.</b></p>
+      <p class="small mt-s"><b>Best results:</b> a paid Claude plan (Pro or Max) or Claude Code with the most capable model. The free plan works too, but may hit usage limits on a prompt this long or build a simpler dashboard. Other capable models can use it; quality depends on the model.</p>
       <p class="small muted mt-s">This site does not use AI. What you have below is a prompt built from your answers, not a finished plan.</p></div>
   </div>
 

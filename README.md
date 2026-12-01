@@ -18,6 +18,16 @@ Becoming 2027 interviews you about your life, ambitions and constraints, one que
 
 No account, no backend, no API keys. Everything stays in your browser's `localStorage`. The site does not run any AI. It writes the prompt; Claude does the planning.
 
+### Which AI should I use?
+
+The prompt asks the model to plan a whole year **and** build a complete dashboard, which is a big job.
+
+- **Best:** a paid Claude plan (Pro or Max), or Claude Code, with the most capable model. This gives the most polished and complete Year Engine.
+- **Works:** the free Claude plan. Because the prompt is long, it may hit usage limits or produce a simpler dashboard.
+- **Any capable model** can use the prompt. The quality of the result depends on the model.
+
+Live site: **https://becoming2027.vercel.app**
+
 ---
 
 ## Screenshots
@@ -116,8 +126,17 @@ src/
   create.ts         Interview and completion UI
   styles.css        Shared design language, taken from the dashboard
   selfcheck.ts      Assertion-based checks run by npm test
+public/             Copied as-is into the build: favicon, og.png, robots.txt, sitemap.xml, llms.txt
 docs/screenshots/   Images used in this README
 ```
+
+### Search and AI discoverability
+
+- **SEO:** a title and meta description on every page, canonical URLs, Open Graph and Twitter cards with a preview image, a favicon, `robots.txt` and `sitemap.xml`
+- **AEO (answer engines):** a visible FAQ on the landing page, mirrored in `FAQPage` structured data
+- **GEO (generative engines):** `WebSite` and `WebApplication` JSON-LD (including the "Becoming2027" spelling), plus [`public/llms.txt`](public/llms.txt), a plain-language summary for AI crawlers
+
+If the site moves to a new domain, replace `becoming2027.vercel.app` in `index.html`, `demo.html`, `create.html` and the files in `public/`.
 
 ### Adding or changing questions
 
